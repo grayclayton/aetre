@@ -26,7 +26,12 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           name: AETRE MCP ${{ github.ref_name }}
-          files: target/release/aetre-mcp
+          files: |
+            target/release/aetre-mcp
+            LICENSE
+            LICENSING.md
+            THIRD_PARTY_NOTICES.md
+            DATASETS.md
 
   publish-image:
     # The OCI package the MCP registry entry points at. Built from the same tag

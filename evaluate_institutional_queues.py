@@ -1,11 +1,9 @@
-"""Empirical Institutional Queue Benchmark (Gray, 2026).
+"""Synthetic institutional queue demonstration (Gray, 2026).
 
-Evaluates the Governed Agent's Pillar V Knapsack Admission Controller,
-Bayesian Value-of-Information (VOI) triage, Kingman heavy-traffic queue congestion,
-and Proposition 1 recall bounds across empirical candidate streams from:
-1. OpenReview / PeerRead (NeurIPS & ICLR peer review scores and variance)
-2. NIH RePORTER (Biomedical research grant priority percentiles and budgets)
-3. USPTO PatentsView (Utility patent examination backlogs and examiner utilization)
+Exercises VOI triage, capacity allocation, and queue models using fictional
+review, grant, and patent fixtures. No records are fetched from OpenReview,
+PeerRead, NIH RePORTER, or USPTO PatentsView. Outcomes and costs are assigned
+scenario inputs, not observations or evidence of institutional effectiveness.
 """
 from __future__ import annotations
 
@@ -397,8 +395,8 @@ def simulate_shadow_price_escalation_curve(
 def run_full_institutional_benchmark() -> Dict[str, Any]:
     """Runs full benchmark suite across OpenReview, NIH, and USPTO datasets."""
     print("=" * 80)
-    print("  EMPIRICAL INSTITUTIONAL QUEUE BENCHMARK (Gray, 2026)")
-    print("  Connecting Macroeconomic Triage to Real-World Academic & Patent Queues")
+    print("  SYNTHETIC INSTITUTIONAL QUEUE DEMONSTRATION (Gray, 2026)")
+    print("  Fictional review, grant, and patent scenarios; no institutional validation")
     print("=" * 80)
 
     openreview_data = load_openreview_data()
@@ -413,6 +411,8 @@ def run_full_institutional_benchmark() -> Dict[str, Any]:
 
     results: Dict[str, Any] = {
         "benchmark_metadata": {
+            "synthetic": True,
+            "provenance": "Fictional institutional scenarios; assigned outcomes, not observations",
             "version": "1.0.0",
             "date": "2026-09-15",
             "stakes": {"reward": 0.02, "loss": 0.10, "ratio": 5.0, "p_star": 0.833333},

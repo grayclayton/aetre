@@ -4,4 +4,6 @@
 target
 examples
 *.md
+!LICENSING.md
+!THIRD_PARTY_NOTICES.md
 fly.toml

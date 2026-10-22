@@ -4,7 +4,7 @@ description: High-performance Bayesian Value-of-Information (VOI) triage, Kingma
 license: AGPL-3.0-or-later
 metadata:
   author: Clayton Gray
-  portal: https://www.lithiumeel.com/aetre
+  portal: https://github.com/grayclayton/aetre
   paper: https://ssrn.com/abstract=7161458
   doi: 10.5281/zenodo.22098366
 ---
@@ -60,10 +60,13 @@ Activate this skill when:
 
 ---
 
-## Dual-Licensing & Commercial Inquiries
+## License and research publication status
 
-* **Academic & Open-Source Research:** Licensed under [GNU AGPL-3.0](https://github.com/grayclayton/aetre/blob/main/LICENSE).
-* **Enterprise & Commercial Deployment:** Organizations integrating AETRE into proprietary software, closed cloud pipelines, or private fund CRMs without AGPL copyleft obligations require an **AETRE Commercial License**.
-* **Licensing Contact:** `contact@lithiumeel.com` | `privacy@lithiumeel.com`
-* **Portal:** [https://www.lithiumeel.com/aetre](https://www.lithiumeel.com/aetre)
+The source is licensed under [AGPL-3.0-or-later](https://github.com/grayclayton/aetre/blob/main/LICENSE),
+including commercial use that complies with its terms. No new commercial
+licenses, paid pilots, managed hosting, consulting, or paid support are
+currently offered. The project website is paused. Earlier AGPL grants and
+any existing written agreements are unaffected.
 
+Use [GitHub issues](https://github.com/grayclayton/aetre/issues) for project
+questions and privacy@lithiumeel.com for private security or privacy reports.

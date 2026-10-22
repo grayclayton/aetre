@@ -205,16 +205,16 @@ pub struct ResolvedLicense {
 /// Resolves the full license status from tool arguments, headers, env vars, or local config file.
 /// Returns license status overview for aetre_system_catalog.
 ///
-/// Every tool runs at every tier. A commercial license buys an exemption from
-/// AGPL-3.0 copyleft for closed-source and hosted use, not extra tools, so
-/// there is nothing here to lock.
+/// Every tool runs at every tier. New commercial licenses and paid services
+/// are not currently offered. Existing license-token handling is retained
+/// for compatibility; it does not grant a separate commercial agreement.
 pub fn get_quota_status(tier: LicenseTier) -> Value {
     json!({
         "active_tier": tier.as_str(),
         "tier_name": tier.display_name(),
         "tool_access": "All tools are available at every tier.",
-        "commercial_license_covers": "Exemption from AGPL-3.0 copyleft for closed-source and hosted use.",
-        "licensing": "https://www.lithiumeel.com/aetre"
+        "commercial_license_covers": "No new commercial licenses or paid services are currently offered. Existing written agreements, if any, are unaffected.",
+        "licensing": "https://github.com/grayclayton/aetre/blob/main/LICENSING.md"
     })
 }
 

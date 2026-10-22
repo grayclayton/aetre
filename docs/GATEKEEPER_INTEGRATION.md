@@ -141,11 +141,11 @@ And halts execution, preventing downstream test runners from being scheduled.
 
 ## 4. Economic ROI Summary
 
-Based on empirical benchmarks in [`docs/BENCHMARKS.md`](BENCHMARKS.md):
+The synthetic demonstration in [BENCHMARKS.md](BENCHMARKS.md) uses assigned cost inputs. These figures are not measured production savings or official SWE-bench results; Docker escalation in dry-run mode is simulated:
 
 | Architecture | 15-PR Representative Corpus | Docker Invocations | Compute Cost | Cost Reduction |
 |---|---|---|---|---|
 | **Naive Full CI** (Containerize All) | 15 PRs evaluated | 15 containers | $30.00 | Baseline |
 | **Road A Host Gatekeeper** | 15 PRs evaluated | 7 containers | $0.0197 | **99.93% Savings** |
 
-By running host screening at Tier 0 ($0.0000) and Tier 1 ($0.0001), 53.3% of PRs are rejected before containerization, eliminating wasted CI minutes and preserving engineering focus.
+In this constructed fixture, 53.3% of tasks are screened before container escalation. Actual detection rates, execution costs, and review benefits depend on the workload and verification setup.

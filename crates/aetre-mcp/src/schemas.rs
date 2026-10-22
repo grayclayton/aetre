@@ -125,7 +125,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["arrival_rate", "service_rate"]
@@ -151,7 +151,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["deprioritized_pool_size", "audited_sample_size", "audited_high_value_found"]
@@ -185,7 +185,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["generation_cost", "submission_fee", "private_acceptance_value", "total_potential_applicants", "acceptance_capacity"]
@@ -252,7 +252,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["prior_mean", "prior_variance", "evaluations"]
@@ -291,7 +291,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["posterior_mean", "posterior_variance", "selection_boundary"]
@@ -325,7 +325,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["base_fee", "submission_count"]
@@ -354,7 +354,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["pools"]
@@ -380,7 +380,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Optional AETRE Pro or Enterprise license key for unlimited checks."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["text"]
@@ -422,7 +422,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key required."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 }
             }
@@ -653,7 +653,7 @@ pub(crate) fn all_tools() -> Value {
                     },
                     "api_key": {
                         "type": "string",
-                        "description": "Enterprise license key."
+                        "description": "Optional legacy license token for compatibility. All tools are available under the AGPL; no new commercial licenses are currently offered."
                     }
                 },
                 "required": ["proposals", "reviewers"]

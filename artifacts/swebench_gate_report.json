@@ -30,21 +30,21 @@
     {
       "candidate_id": "PR-101",
       "repo": "django/django",
-      "issue_id": "issue-14050",
+      "issue_id": "SYNTH-ISSUE-14050",
       "title": "Fix Q() objects deconstruction with empty children",
       "expected_utility": 0.045
     },
     {
       "candidate_id": "PR-102",
       "repo": "sympy/sympy",
-      "issue_id": "issue-18198",
+      "issue_id": "SYNTH-ISSUE-18198",
       "title": "Handle zero power in polynomial evaluate",
       "expected_utility": 0.038
     },
     {
       "candidate_id": "PR-103",
       "repo": "pallets/flask",
-      "issue_id": "issue-4122",
+      "issue_id": "SYNTH-ISSUE-4122",
       "title": "Strip port in host matching when SERVER_NAME is set",
       "expected_utility": 0.032
     }
@@ -122,5 +122,8 @@
       "repo": "pallets/flask",
       "expected_utility": 0.02
     }
-  ]
+  ],
+  "synthetic": true,
+  "provenance": "Handwritten toy tasks; not official SWE-bench or upstream pull requests",
+  "cost_basis": "Assigned simulation costs, not measured production CI spending"
 }

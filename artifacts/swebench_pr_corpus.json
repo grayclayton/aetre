@@ -2,7 +2,7 @@
   {
     "candidate_id": "PR-101",
     "repo": "django/django",
-    "issue_id": "issue-14050",
+    "issue_id": "SYNTH-ISSUE-14050",
     "title": "Fix Q() objects deconstruction with empty children",
     "patch_code": "def fix_q(children):\n    return [c for c in children if c is not None]\n",
     "reference_code": "def fix_q(children):\n    return [c for c in children if c is not None]\n",
@@ -40,12 +40,14 @@
         },
         "tier": 3
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-102",
     "repo": "sympy/sympy",
-    "issue_id": "issue-18198",
+    "issue_id": "SYNTH-ISSUE-18198",
     "title": "Handle zero power in polynomial evaluate",
     "patch_code": "def poly_eval(coeff, power):\n    if power == 0:\n        return 1\n    return coeff ** power\n",
     "reference_code": "def poly_eval(coeff, power):\n    if power == 0:\n        return 1\n    return coeff ** power\n",
@@ -75,12 +77,14 @@
         },
         "tier": 3
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-103",
     "repo": "pallets/flask",
-    "issue_id": "issue-4122",
+    "issue_id": "SYNTH-ISSUE-4122",
     "title": "Strip port in host matching when SERVER_NAME is set",
     "patch_code": "def match_host(host):\n    return host.split(':')[0].lower()\n",
     "reference_code": "def match_host(host):\n    return host.split(':')[0].lower()\n",
@@ -107,12 +111,14 @@
         },
         "tier": 3
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-104",
     "repo": "psf/requests",
-    "issue_id": "issue-5210",
+    "issue_id": "SYNTH-ISSUE-5210",
     "title": "Normalize headers to lowercase byte string",
     "patch_code": "def norm_hdr(k, v):\n    return (k.lower().strip(), v.strip())\n",
     "reference_code": "def norm_hdr(k, v):\n    return (k.lower().strip(), v.strip())\n",
@@ -142,12 +148,14 @@
         },
         "tier": 3
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-105",
     "repo": "scikit-learn/scikit-learn",
-    "issue_id": "issue-20412",
+    "issue_id": "SYNTH-ISSUE-20412",
     "title": "Support n_features_in_ attribute validation",
     "patch_code": "def check_features(n_in, n_exp):\n    return n_in == n_exp\n",
     "reference_code": "def check_features(n_in, n_exp):\n    return n_in == n_exp\n",
@@ -177,36 +185,44 @@
         },
         "tier": 3
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-106",
     "repo": "django/django",
-    "issue_id": "issue-14051",
+    "issue_id": "SYNTH-ISSUE-14051",
     "title": "Refactor model save kwargs handling",
     "patch_code": "def save_kwargs(kw)\n    return kw.copy()",
-    "reference_code": "def save_kwargs(kw):\n    return kw.copy()"
+    "reference_code": "def save_kwargs(kw):\n    return kw.copy()",
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-107",
     "repo": "sympy/sympy",
-    "issue_id": "issue-18200",
+    "issue_id": "SYNTH-ISSUE-18200",
     "title": "Add complex conjugate simplification",
     "patch_code": "def conjugate(expr):\n    if (expr is None return None\n    return expr",
-    "reference_code": "def conjugate(expr):\n    if expr is None: return None\n    return expr"
+    "reference_code": "def conjugate(expr):\n    if expr is None: return None\n    return expr",
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-108",
     "repo": "pallets/flask",
-    "issue_id": "issue-4125",
+    "issue_id": "SYNTH-ISSUE-4125",
     "title": "Clean route prefix decorator",
     "patch_code": "def route_prefix(p):\n  return\n   p.rstrip('/')",
-    "reference_code": "def route_prefix(p):\n    return p.rstrip('/')"
+    "reference_code": "def route_prefix(p):\n    return p.rstrip('/')",
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-109",
     "repo": "psf/requests",
-    "issue_id": "issue-5215",
+    "issue_id": "SYNTH-ISSUE-5215",
     "title": "Handle chunked upload encoding",
     "patch_code": "def chunk_encode(data):\n    return len(data) // len(data)\n",
     "reference_code": "def chunk_encode(data):\n    return 1 if len(data) > 0 else 0\n",
@@ -218,12 +234,14 @@
         },
         "tier": 1
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-110",
     "repo": "scikit-learn/scikit-learn",
-    "issue_id": "issue-20415",
+    "issue_id": "SYNTH-ISSUE-20415",
     "title": "Initialize clustering centroids with random seed",
     "patch_code": "def init_centroids(k):\n    raise ValueError('unsupported clustering k')\n",
     "reference_code": "def init_centroids(k):\n    return list(range(k))\n",
@@ -235,12 +253,14 @@
         },
         "tier": 1
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-111",
     "repo": "django/django",
-    "issue_id": "issue-14055",
+    "issue_id": "SYNTH-ISSUE-14055",
     "title": "Safe query ordering string validation",
     "patch_code": "def order_by_clause(f):\n    return f.upper() if f else None\n",
     "reference_code": "def order_by_clause(f):\n    return f.lower() if f else ''\n",
@@ -252,12 +272,14 @@
         },
         "tier": 1
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-112",
     "repo": "sympy/sympy",
-    "issue_id": "issue-18210",
+    "issue_id": "SYNTH-ISSUE-18210",
     "title": "Strict degree comparison for univariate polynomials",
     "patch_code": "def is_higher_degree(d1, d2):\n    return d1 >= d2\n",
     "reference_code": "def is_higher_degree(d1, d2):\n    return d1 > d2\n",
@@ -278,12 +300,14 @@
         },
         "tier": 2
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-113",
     "repo": "pallets/flask",
-    "issue_id": "issue-4130",
+    "issue_id": "SYNTH-ISSUE-4130",
     "title": "Cookie max age calculation with boundary offset",
     "patch_code": "def cookie_expiry(secs):\n    return secs - 1 if secs > 0 else 0\n",
     "reference_code": "def cookie_expiry(secs):\n    return secs if secs > 0 else 0\n",
@@ -302,12 +326,14 @@
         },
         "tier": 2
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-114",
     "repo": "psf/requests",
-    "issue_id": "issue-5220",
+    "issue_id": "SYNTH-ISSUE-5220",
     "title": "Minor docstring formatting in auth module",
     "patch_code": "def auth_header(tok):\n    return f'Bearer {tok}'\n",
     "reference_code": "def auth_header(tok):\n    return f'Bearer {tok}'\n",
@@ -334,12 +360,14 @@
         },
         "tier": 3
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   },
   {
     "candidate_id": "PR-115",
     "repo": "scikit-learn/scikit-learn",
-    "issue_id": "issue-20420",
+    "issue_id": "SYNTH-ISSUE-20420",
     "title": "Add alias parameter for legacy deprecation",
     "patch_code": "def alias_param(p):\n    return p\n",
     "reference_code": "def alias_param(p):\n    return p\n",
@@ -366,6 +394,8 @@
         },
         "tier": 3
       }
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Handwritten fictional task; repository label is illustrative, no affiliation"
   }
 ]

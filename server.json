@@ -4,7 +4,7 @@
   "title": "AETRE & The Governed Agent",
   "description": "Decision-theoretic triage and fail-closed agent gating: 32 tools over stdio.",
   "version": "0.8.1",
-  "websiteUrl": "https://www.lithiumeel.com/aetre",
+  "websiteUrl": "https://github.com/grayclayton/aetre",
   "repository": {
     "url": "https://github.com/grayclayton/aetre",
     "source": "github"

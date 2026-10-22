@@ -36,11 +36,12 @@ default and refuses any other address without `AETRE_HTTP_SERVER_TOKEN`.
 
 ## Licence
 
-AGPL-3.0-or-later. Every tool runs at every tier; a commercial licence covers
-exemption from copyleft for closed-source and hosted use, not access to tools.
+AGPL-3.0-or-later, including commercial use that complies with its terms.
+Every tool runs at every tier. No new commercial licenses or paid services
+are currently offered. See the repository LICENSING.md for current status.
 
 ## Links
 
 - Repository: <https://github.com/grayclayton/aetre>
-- Website: <https://www.lithiumeel.com/aetre>
+- Project website: paused; use the repository for documentation and issues.
 - mcp-name: io.github.grayclayton/aetre-mcp

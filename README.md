@@ -6,13 +6,12 @@
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-green.svg)](LICENSE)
 [![Rust: 1.75+](https://img.shields.io/badge/Rust-1.75%2B-orange.svg)](https://www.rust-lang.org/)
 [![Model Context Protocol](https://img.shields.io/badge/MCP-24%20Tools-purple.svg)](https://modelcontextprotocol.io/)
-[![Live Portal](https://img.shields.io/badge/Portal-lithiumeel.com%2Faetre-emerald.svg)](https://www.lithiumeel.com/aetre)
 
 > **"Governing Autonomous Intelligence in the Age of Abundance."**  
 > A high-performance, mathematically unified decision-theoretic operating system uniting macroeconomic proposal/portfolio triage (AETRE) and microeconomic execution governance (The Governed Agent).
 
 > **Release status: experimental public alpha.** The software and mathematical
-> simulations are testable, but the bundled data are synthetic and do not
+> simulations are testable, but the demonstration records are synthetic and do not
 > establish prospective effectiveness in a live conference, grant, or
 > investment workflow. Use outputs as decision-support diagnostics, not as
 > autonomous acceptance, rejection, funding, or investment decisions.
@@ -129,7 +128,7 @@ AETRE unifies **Macroeconomic Pipeline Triage** (managing institutional review b
 ├── fly.toml                    # Serverless Cloud deployment config
 ├── DATASETS.md                 # Fixture provenance and third-party data guidance
 ├── LICENSE                     # GNU Affero General Public License v3.0 text
-├── LICENSING.md                # AGPL/commercial licensing overview
+├── LICENSING.md                # AGPL licensing and publication status
 └── README.md
 ```
 
@@ -254,21 +253,17 @@ See [`.github/workflows/governed-gate-template.yml`](.github/workflows/governed-
 
 ---
 
-## Open Engine vs. Commercial License
+## Research publication status
 
-AETRE follows an **Open Engine / Dual-Track Architecture**:
+AETRE is an independent open-source research project. No new commercial
+licenses, paid pilots, managed hosting, consulting, or paid support are
+currently offered. The project website is paused. Reports and questions can
+be submitted through this repository's issues; see SECURITY.md for private
+security reports.
 
-| Feature / Capability | Open Engine (AGPL-3.0) | Enterprise Commercial License |
-| :--- | :---: | :---: |
-| **Core Mathematical Algorithms (`aetre-core`)** | ✅ Fully Open & Auditable | ✅ Included |
-| **Model Context Protocol (MCP) Server** | ✅ 24 local native tools | ✅ Same engine, no copyleft obligation |
-| **Micro Execution Governance (Governed Agent)** | ✅ Included (Road A Gate) | ✅ Enterprise Policy Enforcement |
-| **Local CLI & Terminal Simulation Harness** | ✅ Included | ✅ Included |
-| **Author Pre-Flight Scans** | ✅ Source-configurable | ✅ Supported Unlimited Deployment |
-| **Automated VC Dealflow Webhook (Airtable/Affinity)** | Local script | ✅ Local script, commercially licensed |
-| **Custom Institutional Priors Calibration** | Open Source | ✅ Pre-Trained Enterprise Priors |
-| **Commercial Exemption (No AGPL copyleft)** | ❌ Bound by AGPL-3.0 | ✅ Full Commercial License |
-| **Support** | Community | ✅ Direct channel to the author |
+The code remains available under AGPL-3.0-or-later, including for commercial
+use that complies with that license. This publication status does not revoke
+rights already granted or alter any existing written agreement.
 
 ---
 
@@ -298,14 +293,19 @@ If you use AETRE or the Governed Agent runtime in your research or production sy
 
 ---
 
-## License & Inquiries
+## License & Contact
 
-This software is distributed under a **Dual-License Model**:
-* **Open-source option:** The code is licensed under [AGPL-3.0-or-later](LICENSE), including for commercial use, subject to the AGPL's terms.
-* **Commercial option:** Organizations wishing to use AETRE or the Governed Agent without the AGPL's copyleft obligations may negotiate a separate written commercial license. See [LICENSING.md](LICENSING.md).
+The code is licensed under [AGPL-3.0-or-later](LICENSE), including for
+commercial use subject to its terms. See [LICENSING.md](LICENSING.md).
+Third-party components retain their own terms; the locked Rust dependency
+inventory and bundled notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-All bundled example datasets are synthetic test fixtures, not empirical validation corpora. See [DATASETS.md](DATASETS.md) before using or redistributing external data. Evaluation fingerprints emitted by the engine are deterministic reproducibility identifiers; they are not signed receipts or proof of external validation.
+Bundled demonstration datasets are synthetic fixtures, not empirical
+validation corpora. This includes the institutional queue examples and the
+15-task gatekeeper demonstration. See [DATASETS.md](DATASETS.md) for their
+scope and provenance. Evaluation fingerprints are reproducibility identifiers,
+not proof of external validation or a guarantee of safe execution.
 
 * **Author & Maintainer:** Clayton Gray
-* **Portal & Licensing:** [https://www.lithiumeel.com/aetre](https://www.lithiumeel.com/aetre)
-* **Inquiries:** `contact@lithiumeel.com` | `privacy@lithiumeel.com`
+* **Project questions:** [GitHub issues](https://github.com/grayclayton/aetre/issues)
+* **Private security or privacy reports:** `privacy@lithiumeel.com`

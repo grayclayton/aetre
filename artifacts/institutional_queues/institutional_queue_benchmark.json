@@ -12,7 +12,9 @@
       "OpenReview",
       "NIH Grants",
       "USPTO Patents"
-    ]
+    ],
+    "synthetic": true,
+    "provenance": "Fictional institutional scenarios; assigned outcomes, not observations"
   },
   "datasets": {
     "openreview": {
@@ -26,8 +28,8 @@
         "naive_fifo": {
           "policy_name": "Naive FIFO (Unregulated Order)",
           "admitted_ids": [
-            "OPENREVIEW-ICLR-2025-01",
-            "OPENREVIEW-ICLR-2025-02"
+            "SYNTH-REVIEW-001",
+            "SYNTH-REVIEW-002"
           ],
           "admitted_count": 2,
           "rejected_count": 2,
@@ -41,7 +43,7 @@
         "static_threshold": {
           "policy_name": "Static Threshold (Cutoff p* = 0.83)",
           "admitted_ids": [
-            "OPENREVIEW-ICLR-2025-03"
+            "SYNTH-REVIEW-003"
           ],
           "admitted_count": 1,
           "rejected_count": 3,
@@ -55,7 +57,7 @@
         "pillar5_knapsack": {
           "policy_name": "Pillar V Knapsack Regulation (K = 2)",
           "admitted_ids": [
-            "OPENREVIEW-ICLR-2025-03"
+            "SYNTH-REVIEW-003"
           ],
           "admitted_count": 1,
           "rejected_count": 3,
@@ -69,8 +71,8 @@
         "bayesian_voi_triage": {
           "policy_name": "Bayesian VOI Epistemic Triage (3-Stream)",
           "admitted_ids": [
-            "OPENREVIEW-ICLR-2025-03",
-            "OPENREVIEW-ICLR-2025-01"
+            "SYNTH-REVIEW-003",
+            "SYNTH-REVIEW-001"
           ],
           "admitted_count": 2,
           "rejected_count": 2,
@@ -94,8 +96,8 @@
         "naive_fifo": {
           "policy_name": "Naive FIFO (Unregulated Order)",
           "admitted_ids": [
-            "NIH-R01-CA294810",
-            "NIH-R01-AI198422"
+            "SYNTH-GRANT-001",
+            "SYNTH-GRANT-002"
           ],
           "admitted_count": 2,
           "rejected_count": 1,
@@ -109,8 +111,8 @@
         "static_threshold": {
           "policy_name": "Static Threshold (Cutoff p* = 0.83)",
           "admitted_ids": [
-            "NIH-R01-CA294810",
-            "NIH-R01-AI198422"
+            "SYNTH-GRANT-001",
+            "SYNTH-GRANT-002"
           ],
           "admitted_count": 2,
           "rejected_count": 1,
@@ -124,8 +126,8 @@
         "pillar5_knapsack": {
           "policy_name": "Pillar V Knapsack Regulation (K = 2)",
           "admitted_ids": [
-            "NIH-R01-AI198422",
-            "NIH-R01-CA294810"
+            "SYNTH-GRANT-002",
+            "SYNTH-GRANT-001"
           ],
           "admitted_count": 2,
           "rejected_count": 1,
@@ -139,8 +141,8 @@
         "bayesian_voi_triage": {
           "policy_name": "Bayesian VOI Epistemic Triage (3-Stream)",
           "admitted_ids": [
-            "NIH-R01-AI198422",
-            "NIH-R01-CA294810"
+            "SYNTH-GRANT-002",
+            "SYNTH-GRANT-001"
           ],
           "admitted_count": 2,
           "rejected_count": 1,
@@ -164,7 +166,7 @@
         "naive_fifo": {
           "policy_name": "Naive FIFO (Unregulated Order)",
           "admitted_ids": [
-            "US-PAT-APP-18/921,440"
+            "SYNTH-PATENT-001"
           ],
           "admitted_count": 1,
           "rejected_count": 1,
@@ -178,7 +180,7 @@
         "static_threshold": {
           "policy_name": "Static Threshold (Cutoff p* = 0.83)",
           "admitted_ids": [
-            "US-PAT-APP-18/921,440"
+            "SYNTH-PATENT-001"
           ],
           "admitted_count": 1,
           "rejected_count": 1,
@@ -192,7 +194,7 @@
         "pillar5_knapsack": {
           "policy_name": "Pillar V Knapsack Regulation (K = 1)",
           "admitted_ids": [
-            "US-PAT-APP-18/921,440"
+            "SYNTH-PATENT-001"
           ],
           "admitted_count": 1,
           "rejected_count": 1,
@@ -206,7 +208,7 @@
         "bayesian_voi_triage": {
           "policy_name": "Bayesian VOI Epistemic Triage (3-Stream)",
           "admitted_ids": [
-            "US-PAT-APP-18/921,440"
+            "SYNTH-PATENT-001"
           ],
           "admitted_count": 1,
           "rejected_count": 1,

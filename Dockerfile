@@ -26,6 +26,8 @@ WORKDIR /app
 
 # COPY preserves the executable bit, which matters: there is no chmod here.
 COPY --from=builder /usr/src/aetre/target/release/aetre-mcp /app/aetre-mcp
+# Preserve project and dependency notices in the distributed image.
+COPY LICENSE LICENSING.md THIRD_PARTY_NOTICES.md /app/licenses/
 
 # HTTP JSON-RPC API (/api/status, /api/tool). This is not an MCP transport:
 # MCP clients speak stdio to this same binary.
