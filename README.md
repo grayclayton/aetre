@@ -7,8 +7,7 @@
 [![Rust: 1.75+](https://img.shields.io/badge/Rust-1.75%2B-orange.svg)](https://www.rust-lang.org/)
 [![Model Context Protocol](https://img.shields.io/badge/MCP-33%20Tools-purple.svg)](https://modelcontextprotocol.io/)
 
-> **"Governing Autonomous Intelligence in the Age of Abundance."**  
-> A high-performance, mathematically unified decision-theoretic operating system uniting macroeconomic proposal/portfolio triage (AETRE) and microeconomic execution governance (The Governed Agent).
+> **In plain English:** When AI makes it cheap to generate endless proposals, papers, pitches, and code changes, human review becomes the bottleneck. AETRE is a research toolkit that helps focus limited review and verification time on the borderline cases where human judgment matters most.
 
 > **Release status: experimental public alpha.** The software and mathematical
 > simulations are testable, but the demonstration records are synthetic and do not

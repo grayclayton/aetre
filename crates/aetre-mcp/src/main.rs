@@ -414,6 +414,11 @@ mod tests {
         let content_text = res["content"][0]["text"].as_str().unwrap();
         assert!(content_text.contains("AETRE"));
         assert!(content_text.contains("openreview"));
+        let parsed: Value = serde_json::from_str(content_text).unwrap();
+        assert_eq!(
+            parsed["total_tools"].as_u64(),
+            Some(list_tools().as_array().unwrap().len() as u64)
+        );
 
         let res_datasets = call_tool(
             "aetre_system_catalog",

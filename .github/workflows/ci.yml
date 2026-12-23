@@ -28,6 +28,18 @@ jobs:
       - name: Hold the Tier 0 gate to CPython's verdict
         run: python3 scripts/check-gate-against-cpython.py
 
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python governance test suite
+        run: python3 -m unittest discover -s tests -t .
+      - name: Run pre-commit verification gate
+        run: python3 scripts/pre-commit-governed-gate.py --all-files
+
   dependency-audit:
     runs-on: ubuntu-latest
     steps:

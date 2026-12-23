@@ -292,13 +292,17 @@ fn dispatch_tool(name: &str, args: Value) -> Value {
                     "writeback_columns": ["aetre_prior_mean", "aetre_variance", "aetre_novelty", "aetre_voi", "aetre_quality_rank", "aetre_voi_rank", "aetre_routing", "aetre_evaluation_fingerprint"]
                 }),
 
-                "tools" => json!({
-                    "section": "Mathematical Engine Tools (20 Tools)",
-                    "tool_count": 20,
-                    "active_license_tier": tier.as_str(),
-                    "active_license_resolution": license::resolve_license(&args),
-                    "tools": list_tools()
-                }),
+                "tools" => {
+                    let tools = list_tools();
+                    let tool_count = tools.as_array().map(|a| a.len()).unwrap_or(0);
+                    json!({
+                        "section": format!("Mathematical Engine Tools ({tool_count} Tools)"),
+                        "tool_count": tool_count,
+                        "active_license_tier": tier.as_str(),
+                        "active_license_resolution": license::resolve_license(&args),
+                        "tools": tools
+                    })
+                }
 
                 "institutional_tiers" => json!({
                     "section": "7 Institutional Deployment Tiers",
@@ -324,29 +328,34 @@ fn dispatch_tool(name: &str, args: Value) -> Value {
                     "prompts": list_prompts()
                 }),
 
-                _ => json!({
-                    "system": "AETRE (Adaptive Epistemic Triage & Recall Engine)",
-                    "version": env!("CARGO_PKG_VERSION"),
-                    "author": "Clayton Gray (2026)",
-                    "paper_reference": "The Innovation-Absorption Gap (SSRN: 7161458)",
-                    "protocol": "Model Context Protocol (MCP 2024-11-05)",
-                    "active_license_tier": tier.as_str(),
-                    "active_license_resolution": license::resolve_license(&args),
-                    "license_details": get_quota_status(tier),
-                    "total_tools": 20,
-                    "total_resources": 4,
-                    "total_prompts": 3,
-                    "benchmark_datasets": ["openreview", "nih", "uspto", "paperswithcode", "arxiv_ssrn_live"],
-                    "database_connectors": ["PostgreSQL", "SQLite", "Snowflake", "BigQuery", "Airtable", "Notion", "Affinity"],
-                    "institutional_tiers_supported": 7,
-                    "quick_actions": {
-                        "read_dataset_catalog": "resources/read with uri='aetre://catalog/datasets'",
-                        "read_db_schema": "resources/read with uri='aetre://schemas/database-writeback'",
-                        "read_math_specs": "resources/read with uri='aetre://specs/mathematical-formulations'",
-                        "read_institutional_tiers": "resources/read with uri='aetre://institutional/tiers'",
-                        "read_nih_dataset": "resources/read with uri='aetre://datasets/nih'"
-                    }
-                }),
+                _ => {
+                    let total_tools = list_tools().as_array().map(|a| a.len()).unwrap_or(0);
+                    let total_resources = list_resources().as_array().map(|a| a.len()).unwrap_or(0);
+                    let total_prompts = list_prompts().as_array().map(|a| a.len()).unwrap_or(0);
+                    json!({
+                        "system": "AETRE (Adaptive Epistemic Triage & Recall Engine)",
+                        "version": env!("CARGO_PKG_VERSION"),
+                        "author": "Clayton Gray (2026)",
+                        "paper_reference": "The Innovation-Absorption Gap (SSRN: 7161458)",
+                        "protocol": "Model Context Protocol (MCP 2024-11-05)",
+                        "active_license_tier": tier.as_str(),
+                        "active_license_resolution": license::resolve_license(&args),
+                        "license_details": get_quota_status(tier),
+                        "total_tools": total_tools,
+                        "total_resources": total_resources,
+                        "total_prompts": total_prompts,
+                        "benchmark_datasets": ["openreview", "nih", "uspto", "paperswithcode", "arxiv_ssrn_live"],
+                        "database_connectors": ["PostgreSQL", "SQLite", "Snowflake", "BigQuery", "Airtable", "Notion", "Affinity"],
+                        "institutional_tiers_supported": 7,
+                        "quick_actions": {
+                            "read_dataset_catalog": "resources/read with uri='aetre://catalog/datasets'",
+                            "read_db_schema": "resources/read with uri='aetre://schemas/database-writeback'",
+                            "read_math_specs": "resources/read with uri='aetre://specs/mathematical-formulations'",
+                            "read_institutional_tiers": "resources/read with uri='aetre://institutional/tiers'",
+                            "read_nih_dataset": "resources/read with uri='aetre://datasets/nih'"
+                        }
+                    })
+                }
             };
 
             json!({
