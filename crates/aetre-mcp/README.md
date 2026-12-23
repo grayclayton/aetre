@@ -3,9 +3,9 @@
 Model Context Protocol server for AETRE: decision-theoretic triage of candidate
 work, and fail-closed gating of what an autonomous agent may execute.
 
-32 tools over stdio, in two layers:
+33 tools over stdio, in two layers:
 
-- **22 `aetre_*` tools** — value-of-information scoring, Kingman queue
+- **23 `aetre_*` tools** — value-of-information scoring, Kingman queue
   governance, quadratic staking, heavy-tailed evaluation, calibration and
   backtesting.
 - **10 `governed_*` tools** — stopping policies, review boundaries, knapsack
@@ -28,7 +28,7 @@ layer can be given one:
 
 ```bash
 aetre-mcp --layer=micro   # the 10 Governed Agent tools
-aetre-mcp --layer=macro   # the 22 AETRE tools
+aetre-mcp --layer=macro   # the 23 AETRE tools
 ```
 
 There is also a JSON-RPC HTTP mode for scripted access. It binds loopback by

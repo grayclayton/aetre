@@ -5,7 +5,7 @@
 [![SSRN: 7161458](https://img.shields.io/badge/SSRN-7161458-blue.svg)](https://ssrn.com/abstract=7161458)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-green.svg)](LICENSE)
 [![Rust: 1.75+](https://img.shields.io/badge/Rust-1.75%2B-orange.svg)](https://www.rust-lang.org/)
-[![Model Context Protocol](https://img.shields.io/badge/MCP-24%20Tools-purple.svg)](https://modelcontextprotocol.io/)
+[![Model Context Protocol](https://img.shields.io/badge/MCP-33%20Tools-purple.svg)](https://modelcontextprotocol.io/)
 
 > **"Governing Autonomous Intelligence in the Age of Abundance."**  
 > A high-performance, mathematically unified decision-theoretic operating system uniting macroeconomic proposal/portfolio triage (AETRE) and microeconomic execution governance (The Governed Agent).
@@ -108,7 +108,7 @@ AETRE unifies **Macroeconomic Pipeline Triage** (managing institutional review b
 │   │   ├── src/audit.rs        #   - Horvitz-Thompson exploration audit
 │   │   └── src/staking.rs      #   - Super-linear anti-sybil staking
 │   ├── aetre-cli/              # Native CLI for simulations, bounds & backtests
-│   └── aetre-mcp/              # Model Context Protocol server (24 tools, 4 resources, 3 prompts)
+│   └── aetre-mcp/              # Model Context Protocol server (33 tools, 4 resources, 3 prompts)
 ├── python/
 │   └── governed_agent/         # Python reference runtime for agent execution governance
 ├── scripts/
@@ -144,7 +144,7 @@ cargo clippy --workspace --all-targets -- -D warnings
 
 ### 2. Run the Python Reference Governance Suite
 ```bash
-python -m unittest discover -s tests
+python -m unittest discover -s tests -t .
 ```
 
 ### 3. Run the Standalone Governed Agent Pre-Commit Gate
@@ -175,7 +175,7 @@ python evaluate_institutional_queues.py
 
 ## Model Context Protocol (MCP) Integration
 
-AETRE provides a high-performance native JSON-RPC 2.0 Model Context Protocol (MCP) server implementing **24 Tools**, **4 Resources**, and **3 Pre-Configured Prompts** for Claude Desktop, Cursor, and autonomous agent sidecars.
+AETRE provides a high-performance native JSON-RPC 2.0 Model Context Protocol (MCP) server implementing **33 Tools**, **4 Resources**, and **3 Pre-Configured Prompts** for Claude Desktop, Cursor, and autonomous agent sidecars.
 
 ### Configuration (Claude Desktop / Cursor)
 
@@ -200,15 +200,15 @@ cargo run -p aetre-mcp -- --serve --headless
 
 HTTP mode binds to `127.0.0.1:8080` by default and does not enable cross-origin browser access. For container deployment, set `AETRE_BIND_ADDRESS=0.0.0.0` and set a strong `AETRE_HTTP_SERVER_TOKEN`. Non-loopback startup fails closed when that token is absent. POST clients must send it in the `X-AETRE-Server-Token` header. Also place the service behind a TLS reverse proxy. The bundled Dockerfile supplies the bind address and runs as a non-root user.
 
-### Comprehensive 24-Tool Catalog
+### Comprehensive 33-Tool Catalog
 
-#### Macroeconomic Pipeline & Portfolio Tools (AETRE)
+#### Macroeconomic Pipeline & Portfolio Tools (`--layer=macro`, 23 tools)
 1. `aetre_system_catalog`: Diagnostic catalog of registered tools, resources, and algorithms.
-2. `aetre_triage_proposal`: Full three-stream triage routing (`FAST_DROP`, `VOI_QUEUE`, `AUTO_PASS`).
+2. `aetre_triage_proposal`: Full three-stream triage routing (`FAST-REJECT`, `DEEP REVIEW`, `FAST-PASS`).
 3. `aetre_calculate_voi`: Closed-form Gaussian Value-of-Information ($V^*$) calculation.
 4. `aetre_check_governor`: Kingman heavy-traffic queue delay ($E[W_q]$) forecasting and capacity throttling.
 5. `aetre_exploration_audit`: Horvitz-Thompson unbiased discovery rate estimator ($\hat{H}_D$) for rejected pools.
-6. `aetre_evaluate_staking`: Anti-sybil quadratic staking schedule for incoming proposals.
+6. `aetre_evaluate_staking`: Submitter entry equilibrium simulation under generation costs and refundable deposits.
 7. `aetre_proposition_1_bound`: Asymptotic recall bound ($R_N \le \min(1, K_N / H_N)$) verification.
 8. `aetre_correlated_posterior_update`: Multi-agent reviewer consensus correlation debiasing.
 9. `aetre_heavy_tailed_voi`: Pareto power-law ($\alpha \approx 1.25$) expected value of information for extreme outcomes.
@@ -217,18 +217,27 @@ HTTP mode binds to `127.0.0.1:8080` by default and does not enable cross-origin 
 12. `aetre_author_preflight_benchmark`: Pre-flight variance and review risk diagnostic for manuscript drafts.
 13. `aetre_simulate_benchmark`: End-to-end multi-policy institutional pipeline Monte Carlo simulation.
 14. `aetre_batch_triage`: Bulk dataset triage for high-volume portfolio operations.
-15. `aetre_recall_scaling_curve`: Empirical recall scaling curves across arrival volumes.
-16. `aetre_congestion_matching`: Bipartite reviewer-candidate matching under capacity constraints.
-17. `aetre_sequential_stopping_rule`: Wald sequential likelihood ratio multi-round review termination.
-18. `aetre_platt_calibrate`: Empirical score recalibration via Platt sigmoid transformations.
-19. `aetre_empirical_bootstrap`: Non-parametric bootstrap confidence intervals for triage policies.
-20. `aetre_frontier_sweep`: Multi-dimensional ROC and cost-utility frontier sweep.
+15. `aetre_recall_scaling_curve`: Theoretical recall scaling curves across arrival volumes.
+16. `aetre_fit_boundary`: Fits the decision boundary to a venue's own calibration data by sweeping thresholds.
+17. `aetre_heldout_backtest`: Multi-policy held-out review allocation backtest with paired bootstrap intervals.
+18. `aetre_calibrate_scorer`: Platt logistic score recalibration returning slope, intercept, ECE, and Brier score.
+19. `aetre_multi_attribute_voi`: Multi-attribute Bayesian VOI across novelty, rigor, impact, and feasibility.
+20. `aetre_congestion_matching`: Bipartite reviewer-candidate matching under Kingman utilization constraints.
+21. `aetre_sequential_stopping_rule`: Dynamic Bayesian sequential stopping boundaries for multi-round review.
+22. `aetre_investment_benchmark`: Synthetic heavy-tailed venture dealflow triage benchmark.
+23. `aetre_staking_curve`: Equilibrium sweep across a range of submission staking fees.
 
-#### Microeconomic Agent Runtime Governance Tools (Governed Agent)
-21. `governed_bellman_triage`: Evaluates agent action triage via Bellman dynamic programming and computes Expected Value of Verification ($V^*$).
-22. `governed_review_boundary`: Computes the tripartite decision boundary ($\Delta u = u_{\text{auto}} - u_{\text{review}}$) classifying candidates into `AUTO_EXECUTE`, `REQUIRE_REVIEW`, or `REJECT`.
-23. `governed_knapsack_admit`: Density-greedy $c\mu$-rule knapsack controller packing candidates by value density ($\rho_i = \Delta u_i / c_i$) under budget $K$.
-24. `governed_gate_pr`: Road A fail-closed pull request gatekeeper evaluating verification, costs, blast radius, and test regressions.
+#### Microeconomic Agent Runtime Governance Tools (`--layer=micro`, 10 tools)
+24. `governed_bellman_triage`: Evaluates agent action triage via Bellman dynamic programming and computes Expected Value of Verification ($V^*$).
+25. `governed_review_boundary`: Computes the tripartite decision boundary ($\Delta u = u_{\text{auto}} - u_{\text{review}}$) classifying candidates into `AUTO`, `REVIEW`, or `ABSTAIN`.
+26. `governed_knapsack_admit`: Density-greedy $c\mu$-rule knapsack controller packing candidates by value density ($\rho_i = E[U_i] / k_i$) under budget $K$.
+27. `governed_gate_pr`: Road A fail-closed pull request gatekeeper evaluating Tier 0 structural and syntax checks before CI escalation.
+28. `governed_evaluate_action`: Micro-level asymmetric loss evaluation comparing autonomous execution against human deferral.
+29. `governed_stopping_policy`: Finite-horizon optimal stopping solved by backward induction.
+30. `governed_invariant_check`: Declarative safety invariant checks against a runtime state snapshot.
+31. `governed_shadow_price`: Marginal shadow price ($\lambda_K$) of scarce reviewer time under backlog and capacity constraints.
+32. `governed_recall_scaling`: Least-squares fit of the recall saturation curve $\text{Recall}(K) = 1 - e^{-\gamma K}$.
+33. `governed_runtime_audit`: Tamper-evident SHA-256 decision receipt generator for gated agent actions.
 
 ---
 
